@@ -1,0 +1,208 @@
+
+/* HERO ENTRANCE */
+
+.hero-content > * {
+    animation: revealUp 1.1s ease both;
+}
+
+.hero-content .eyebrow {
+    animation-delay: 0.15s;
+}
+
+.hero-content h1 {
+    animation-delay: 0.35s;
+}
+
+.hero-content .hero-description {
+    animation-delay: 0.55s;
+}
+
+.hero-content .discover-link {
+    animation-delay: 0.75s;
+}
+
+.hero-decoration {
+    animation: softFade 2s ease both;
+}
+
+
+/* CONTINUOUS FILMSTRIP */
+
+@keyframes filmstripMove {
+    from {
+        transform: translateX(0);
+    }
+
+    to {
+        transform: translateX(-50%);
+    }
+}
+
+
+/* REVEAL ANIMATIONS */
+
+@keyframes revealUp {
+    from {
+        opacity: 0;
+        transform: translateY(35px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes softFade {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+
+/* ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        scroll-behavior: auto !important;
+        transition-duration: 0.01ms !important;
+    }
+}
+
+/* SCROLL REVEAL ANIMATIONS */
+
+.scroll-reveal {
+    opacity: 0;
+    transform: translateY(30px);
+    transition:
+        opacity 1s ease,
+        transform 1s cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
+.scroll-reveal.is-visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* FLOATING GOLD PARTICLES */
+
+.particles-container {
+    position: fixed;
+    inset: 0;
+    overflow: hidden;
+    pointer-events: none;
+    z-index: 5;
+}
+
+.particle {
+    position: absolute;
+    bottom: -20px;
+    width: 4px;
+    height: 4px;
+    background: var(--gold);
+    border-radius: 50%;
+    opacity: 0;
+    box-shadow: 0 0 10px rgba(197, 164, 109, 0.6);
+    animation: floatParticle linear infinite;
+}
+
+@keyframes floatParticle {
+    0% {
+        transform: translateY(0) translateX(0);
+        opacity: 0;
+    }
+
+    15% {
+        opacity: 0.6;
+    }
+
+    85% {
+        opacity: 0.5;
+    }
+
+    100% {
+        transform: translateY(-110vh) translateX(35px);
+        opacity: 0;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .particle {
+        animation: none;
+        display: none;
+    }
+}
+
+/* FINAL CELEBRATION ENTRANCE */
+
+.celebration-content {
+    animation: celebrationEntrance 1.4s ease both;
+}
+
+@keyframes celebrationEntrance {
+    from {
+        opacity: 0;
+        transform: translateY(35px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+/* CLICK SPARKLE EFFECT */
+.click-sparkle {
+    position: fixed;
+    pointer-events: none;
+    z-index: 15000;
+    color: var(--gold);
+    font-size: 18px;
+    transform: translate(-50%, -50%);
+    animation: sparkleFloat 0.9s ease-out forwards;
+    text-shadow: 0 0 10px rgba(197, 164, 109, 0.5);
+}
+
+@keyframes sparkleFloat {
+    0% {
+        opacity: 1;
+        transform: translate(-50%, -50%) scale(0.5) rotate(0deg);
+    }
+    100% {
+        opacity: 0;
+        transform: translate(-50%, -80px) scale(1.8) rotate(90deg);
+    }
+}
+/* CINEMATIC PHOTO REVEAL */
+.photo-card.scroll-reveal {
+    opacity: 0;
+    transform: translateY(45px) scale(0.96);
+    transition:
+        opacity 1s ease,
+        transform 1.2s cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
+.photo-card.scroll-reveal.is-visible {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+}
+/* FLOATING HERO DECORATION */
+.hero-decoration {
+    animation: gentleFloat 5s ease-in-out infinite;
+}
+
+@keyframes gentleFloat {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-12px);
+    }
+}

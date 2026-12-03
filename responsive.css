@@ -1,0 +1,146 @@
+
+@media (max-width: 768px) {
+
+    .top-nav {
+        padding: 25px 6%;
+    }
+
+    .hero {
+        min-height: 90svh;
+        padding: 140px 6% 90px;
+    }
+
+    .hero h1 {
+        font-size: clamp(65px, 13vw, 95px);
+        letter-spacing: -3px;
+    }
+
+    .hero-decoration {
+        right: 6%;
+        bottom: 7%;
+    }
+
+    .memories-section {
+        padding: 90px 0 70px;
+    }
+
+    .section-heading {
+        margin-bottom: 40px;
+    }
+
+    .photo-card {
+        flex-basis: 245px;
+        width: 245px;
+    }
+
+    .photo-card img {
+        height: 280px;
+    }
+
+    .filmstrip-track {
+        gap: 18px;
+        animation-duration: 35s;
+    }
+
+    .countdown-section {
+        padding: 100px 6%;
+    }
+
+    .countdown {
+        gap: 30px;
+    }
+
+    .site-footer {
+        padding: 30px 6%;
+    }
+}
+
+
+@media (max-width: 450px) {
+
+    .nav-date {
+        font-size: 8px;
+        letter-spacing: 1px;
+    }
+
+    .brand {
+        font-size: 11px;
+        letter-spacing: 2px;
+    }
+
+    .hero h1 {
+        font-size: 65px;
+    }
+
+    .hero-description {
+        font-size: 12px;
+    }
+
+    .photo-card {
+        flex-basis: 220px;
+        width: 220px;
+    }
+
+    .photo-card img {
+        height: 250px;
+    }
+
+    .countdown {
+        gap: 25px 35px;
+    }
+
+    .countdown div {
+        min-width: 65px;
+    }
+
+    .site-footer {
+        flex-direction: column;
+        text-align: center;
+    }
+}
+
+@media (max-width: 600px) {
+    .countdown-section {
+        min-height: 400px;
+        padding: 75px 12px;
+    }
+
+    .countdown {
+        gap: 8px;
+    }
+
+    .time-box {
+        min-width: 55px;
+        gap: 9px;
+    }
+
+    .time-box small {
+        font-size: 8px;
+        letter-spacing: 1px;
+    }
+
+    .time-separator {
+        font-size: 23px;
+        padding-bottom: 22px;
+    }
+
+    .countdown-subtitle {
+        font-size: 12px;
+        margin-bottom: 40px;
+    }
+}
+
+@media (max-width: 600px) {
+    .celebration-section {
+        min-height: 550px;
+        padding: 80px 20px;
+    }
+
+    .celebration-message {
+        font-size: 13px;
+    }
+
+    .celebrate-button {
+        padding: 16px 25px;
+    }
+}

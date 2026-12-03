@@ -1,0 +1,275 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#F8F5EF">
+
+    <title>For Mom — With Love</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="animations.css">
+    <link rel="stylesheet" href="responsive.css">
+</head>
+
+<body>
+    <div class="page-loader" id="pageLoader">
+    <div class="loader-content">
+        <span class="loader-star">✦</span>
+        <p>MADE WITH LOVE</p>
+    </div>
+</div>
+<div class="particles-container" aria-hidden="true"></div>
+<div class="custom-cursor" id="customCursor"></div>
+<div class="scroll-progress" id="scrollProgress"></div>
+    <div class="page-wrapper">
+
+        <!-- HERO -->
+
+        <header class="hero" id="home">
+
+            <nav class="top-nav">
+                <a href="#home" class="brand">FOR MOM<span>♡</span></a>
+                <span class="nav-date">16 FEBRUARY 2027</span>
+            </nav>
+
+            <div class="hero-content">
+                <p class="eyebrow">A CELEBRATION OF YOU</p>
+
+                <h1>
+                    To the most<br>
+                    beautiful soul<br>
+                    in my <em>world.</em>
+                </h1>
+
+                <p class="hero-description">
+                    A little collection of moments, memories
+                    and all the love that words cannot hold.
+                </p>
+
+                <a href="#memories" class="discover-link">
+                    SCROLL TO DISCOVER <span>↓</span>
+                </a>
+            </div>
+
+            <div class="hero-decoration">16 / 02</div>
+
+        </header>
+
+
+        <!-- PHOTO FILMSTRIP -->
+
+        <section class="memories-section" id="memories">
+
+            <div class="section-heading">
+                <p class="eyebrow">A COLLECTION OF MOMENTS</p>
+                <h2>Life looks beautiful <em>with you.</em></h2>
+                <p>Little moments. Endless memories.</p>
+            </div>
+
+            <div class="filmstrip-wrapper">
+
+                <div class="filmstrip-track">
+
+                    <div class="photo-card">
+                        <img src="assets/images/photo1.jpg" alt="A special memory">
+                        <span>01 — A beautiful moment</span>
+                    </div>
+
+                    <div class="photo-card">
+                        <img src="assets/images/photo2.jpg" alt="A special memory">
+                        <span>02 — Forever cherished</span>
+                    </div>
+
+                    <div class="photo-card">
+                        <img src="assets/images/photo3.jpg" alt="A special memory">
+                        <span>03 — Simply unforgettable</span>
+                    </div>
+
+                    <div class="photo-card">
+                        <img src="assets/images/photo4.jpg" alt="A special memory">
+                        <span>04 — My favourite memories</span>
+                    </div>
+
+                    <div class="photo-card">
+                        <img src="assets/images/photo5.jpg" alt="A special memory">
+                        <span>05 — All things beautiful</span>
+                    </div>
+
+                    <!-- DUPLICATE SET FOR SEAMLESS LOOP -->
+
+                    <div class="photo-card" onclick="openPhoto(this)">
+                        <img src="assets/images/photo1.jpg" alt="">
+                        <span>01 — A beautiful moment</span>
+                    </div>
+
+                    <div class="photo-card" onclick="openPhoto(this)">
+                        <img src="assets/images/photo2.jpg" alt="">
+                        <span>02 — Forever cherished</span>
+                    </div>
+
+                    <div class="photo-card" onclick="openPhoto(this)">
+                        <img src="assets/images/photo3.jpg" alt="">
+                        <span>03 — Simply unforgettable</span>
+                    </div>
+
+                    <div class="photo-card" onclick="openPhoto(this)">
+                        <img src="assets/images/photo4.jpg" alt="">
+                        <span>04 — My favourite memories</span>
+                    </div>
+
+                    <div class="photo-card" onclick="openPhoto(this)">
+                        <img src="assets/images/photo5.jpg" alt="">
+                        <span>05 — All things beautiful</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <p class="filmstrip-caption">
+                SOME MEMORIES DESERVE TO LAST FOREVER
+            </p>
+
+        </section>
+
+
+<!-- CINEMATIC TEXT MARQUEE -->
+
+<section class="marquee-section">
+    <div class="marquee-track">
+        <span>LOVE YOU ALWAYS</span>
+        <span class="marquee-star">✦</span>
+        <span>MY FIRST HOME</span>
+        <span class="marquee-star">✦</span>
+        <span>MY GREATEST BLESSING</span>
+        <span class="marquee-star">✦</span>
+        <span>LOVE YOU ALWAYS</span>
+        <span class="marquee-star">✦</span>
+        <span>MY FIRST HOME</span>
+        <span class="marquee-star">✦</span>
+        <span>MY GREATEST BLESSING</span>
+        <span class="marquee-star">✦</span>
+    </div>
+</section>
+
+        <!-- COUNTDOWN -->
+
+        <section class="countdown-section" id="birthday">
+
+            <
+<section class="countdown-section" id="birthday">
+
+    <div class="countdown-glow"></div>
+
+    <div class="countdown-content">
+
+        <p class="eyebrow">A DAY MADE FOR YOU</p>
+
+        <h2>Until we celebrate <em>you.</em></h2>
+
+        <p class="countdown-subtitle">
+            Every moment brings us closer to your special day.
+        </p>
+
+        <div class="countdown" id="countdown">
+
+            <div class="time-box">
+                <span id="days">000</span>
+                <small>DAYS</small>
+            </div>
+
+            <div class="time-separator">:</div>
+
+            <div class="time-box">
+                <span id="hours">00</span>
+                <small>HOURS</small>
+            </div>
+
+            <div class="time-separator">:</div>
+
+            <div class="time-box">
+                <span id="minutes">00</span>
+                <small>MINUTES</small>
+            </div>
+
+            <div class="time-separator">:</div>
+
+            <div class="time-box">
+                <span id="seconds">00</span>
+                <small>SECONDS</small>
+            </div>
+
+        </div>
+
+        <p class="countdown-date">16 · FEBRUARY · 2027</p>
+
+    </div>
+</section>
+
+
+        </section>
+
+
+        <!-- FOOTER -->
+
+        <footer class="site-footer">
+            
+<!-- FINAL BIRTHDAY CELEBRATION -->
+
+<section class="celebration-section" id="celebration">
+
+    <div class="celebration-content">
+
+        <span class="celebration-star">✦</span>
+
+        <p class="eyebrow">16 FEBRUARY · A SPECIAL DAY</p>
+
+        <h2>
+            Happy Birthday,
+            <em>Mom.</em>
+        </h2>
+
+        <p class="celebration-message">
+            For every little thing you do, every smile you bring,
+            and every bit of love you give — this day is all yours.
+        </p>
+
+        <button class="celebrate-button" id="celebrateButton">
+            LET'S CELEBRATE <span>✦</span>
+        </button>
+
+        <p class="celebration-signature">
+            With all my love, always.
+        </p>
+
+    </div>
+
+    <div id="confetti-container" aria-hidden="true"></div>
+
+</section>
+
+        </footer>
+
+    </div>
+
+
+<!-- PHOTO LIGHTBOX -->
+
+<div class="lightbox" id="lightbox">
+    <button class="lightbox-close" onclick="closePhoto()">×</button>
+    <img id="lightbox-image" src="" alt="Selected memory">
+    <p id="lightbox-caption"></p>
+</div>
+<button class="back-to-top" id="backToTop" aria-label="Back to top">
+    ↑
+</button>
+    <script src="script.js"></script>
+</body>
+</html>
